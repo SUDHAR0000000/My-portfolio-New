@@ -1,0 +1,38 @@
+:root { --neon: #00f0ff }
+
+.projects { background: #000; color: #e8fbff; padding: 3.5rem 1.5rem; opacity: 0; transform: translateY(18px); }
+
+.container { max-width: 1000px; margin: 0 auto; }
+
+.title { color: var(--neon); font-size: 1.9rem; margin-bottom: 1.25rem; text-align: center }
+
+.card { display: grid; grid-template-columns: 360px 1fr; gap: 20px; background: #070707; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 30px rgba(0,0,0,0.6); transition: transform 220ms ease, box-shadow 220ms ease; }
+
+.card:hover { transform: translateY(-8px); box-shadow: 0 20px 50px #00f0ff33; }
+
+.thumb { position: relative; width: 100%; height: 240px; background: #020202; border-right: 1px solid rgba(0,240,255,0.06); box-shadow: inset 0 0 40px #00f0ff11; }
+
+.cardContent { padding: 18px; display: flex; flex-direction: column; justify-content: center; }
+
+.projectTitle { color: var(--neon); font-size: 1.4rem; margin-bottom: 0.5rem; }
+
+.desc { color: #bfefff; line-height: 1.6; margin-bottom: 1rem; }
+
+.actions { display: flex; gap: 12px; }
+
+.btn { display: inline-block; padding: 10px 14px; background: linear-gradient(90deg,#00f0ff,#00b8ff); color: #001; font-weight: 600; border-radius: 8px; text-decoration: none; box-shadow: 0 6px 20px #00f0ff33; transition: transform 140ms ease, box-shadow 140ms ease; }
+
+.btn:hover { transform: translateY(-4px); box-shadow: 0 10px 38px #00f0ff66; }
+
+.btnOutline { display: inline-block; padding: 10px 14px; color: #bfefff; border: 1px solid rgba(0,240,255,0.12); border-radius: 8px; text-decoration: none; transition: box-shadow 160ms ease; }
+
+.btnOutline:hover { box-shadow: 0 8px 30px #00f0ff33; color: var(--neon); }
+
+.visible { animation: fadeUp 700ms cubic-bezier(0.22,1,0.36,1) forwards; }
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 900px) {
+  .card { grid-template-columns: 1fr; }
+  .thumb { height: 200px; }
+}
