@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 const Hero = () => {
   return (
-    <section className={styles.heroSection}>
+  <section id="hero" className={styles.heroSection}>
       <div className={styles.left}>
         <h1 className={styles.typing}>
           I am Sudhari Dayarathna

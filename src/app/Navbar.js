@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import styles from './Navbar.module.css';
 
 const links = [
-  { id: 'home', label: 'Home' },
+  { id: 'hero', label: 'Home' },
   { id: 'about', label: 'About' },
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
