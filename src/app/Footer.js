@@ -54,7 +54,6 @@ export default function Footer(){
           <ul className="mt-3 space-y-2 text-gray-400">
             <li className="flex items-center gap-2 hover:text-blue-300 transition"><span className="text-blue-500">•</span> Web Development</li>
             <li className="flex items-center gap-2 hover:text-blue-300 transition"><span className="text-blue-500">•</span> Mobile App Development</li>
-            <li className="flex items-center gap-2 hover:text-blue-300 transition"><span className="text-blue-500">•</span> UI/UX Design</li>
             <li className="flex items-center gap-2 hover:text-blue-300 transition"><span className="text-blue-500">•</span> Desktop Applications</li>
           </ul>
         </div>

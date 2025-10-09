@@ -1,6 +1,6 @@
 :root{
-  --bg-start: #001025; /* deep blue */
-  --bg-end: #00040a;   /* near-black */
+  --bg-start: #00122b; /* deep navy */
+  --bg-end: #1b003f;   /* deep purple */
   --glass: rgba(255,255,255,0.04);
   --glass-border: rgba(255,255,255,0.06);
   --neon: #38b6ff; /* neon-blue */
@@ -40,13 +40,15 @@
   color: white;
   font-size: 1.6rem;
   margin: 0 0 0.5rem 0;
-  text-shadow: 0 4px 18px rgba(56,182,255,0.08);
+  text-shadow: 0 6px 26px rgba(56,182,255,0.09);
+  text-align: center;
 }
 
 .lead{
-  color: rgba(223,239,255,0.86);
-  margin-bottom: 1.25rem;
+  color: rgba(223,239,255,0.9);
+  margin-bottom: 1rem;
   line-height: 1.5;
+  max-width: 38rem;
 }
 
 .contact{
@@ -82,7 +84,7 @@
 .social:hover{ transform: translateY(-4px); box-shadow: 0 12px 40px rgba(56,182,255,0.14); }
 
 .card{
-  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015));
   border-radius: 14px;
   padding: 1.2rem;
   backdrop-filter: blur(10px) saturate(120%);
@@ -114,7 +116,7 @@
 
 .textarea{ min-height:140px; resize:vertical; }
 
-.actions{ display:flex; align-items:center; gap:0.8rem; margin-top:0.4rem; }
+.actions{ display:flex; align-items:center; gap:0.8rem; margin-top:0.4rem; justify-content:flex-end; }
 
 .sendBtn{
   background: linear-gradient(90deg, var(--neon), #2aa0ff 60%);
@@ -140,7 +142,7 @@
 /* Responsive - stack on small screens */
 @media (max-width: 880px){
   .inner{ grid-template-columns: 1fr; }
-  .left{ order:2; }
+  .left{ order:2; text-align:left; }
   .card{ order:1; }
 }
 
