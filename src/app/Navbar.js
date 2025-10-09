@@ -25,7 +25,7 @@ export default function Navbar() {
   return (
     <header className={styles.header}>
       <div className={styles.inner}>
-        <div className={styles.brand}>Sudhari</div>
+        <div className={styles.brand}>Sudhari Dayarathna</div>
         <nav className={styles.nav}>
           {links.map((l) => (
             <a key={l.id} href={`#${l.id}`} onClick={(e) => handleNavClick(e, l.id)} className={styles.link}>

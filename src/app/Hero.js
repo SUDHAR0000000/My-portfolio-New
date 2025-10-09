@@ -16,6 +16,7 @@ const Hero = () => {
       <div className={styles.right}>
         <div className={styles.profileWrapper}>
           <div className={styles.glowBorder}>
+            <div className={styles.rotatingRing} aria-hidden="true" />
             <Image
               src="/image_1.jpeg"
               alt="Profile"
